@@ -1,0 +1,347 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mareddy Sai Tejas — Cyber Security Engineer & Builder</title>
+  <meta name="description" content="Mareddy Sai Tejas — B.Tech Computer Science (Cyber Security) student and builder. Android, data engineering, security tooling and full-stack projects with public, verifiable source." />
+  <meta name="author" content="Mareddy Sai Tejas" />
+  <meta name="theme-color" content="#0b0f17" />
+  <link rel="canonical" href="https://mstejas610.github.io/" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="assets/styles.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <!-- NAV -->
+  <header class="nav" id="nav">
+    <a class="nav__brand" href="#top">
+      <span class="nav__mark">ST</span>
+      <span class="nav__name">Sai&nbsp;Tejas</span>
+    </a>
+    <nav class="nav__links" aria-label="Primary">
+      <a href="#about">About</a>
+      <a href="#work">Work</a>
+      <a href="#skills">Skills</a>
+      <a href="#edu">Education</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <a class="btn btn--ghost nav__cta" href="https://github.com/mstejas610" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+  </header>
+
+  <main id="main">
+    <!-- HERO -->
+    <section class="hero" id="top">
+      <div class="hero__bg" aria-hidden="true"></div>
+      <div class="hero__inner">
+        <p class="hero__eyebrow">// B.Tech CSE — Cyber Security · Amrita, Coimbatore</p>
+        <h1 class="hero__title">
+          Mareddy&nbsp;Sai&nbsp;Tejas
+        </h1>
+        <p class="hero__tag">
+          Cyber-security undergrad who <strong>builds</strong> — Android apps, data pipelines and
+          security tooling, shipped with public, verifiable source.
+        </p>
+        <div class="hero__cta">
+          <a class="btn btn--primary" href="#work">View work</a>
+          <a class="btn btn--ghost" href="#contact">Get in touch</a>
+          <a class="btn btn--ghost" href="https://www.linkedin.com/in/mareddy-sai-tejas/" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a>
+        </div>
+        <dl class="hero__stats">
+          <div><dt>Focus</dt><dd>Cyber Security · Android · Data</dd></div>
+          <div><dt>Public repos</dt><dd>28 on GitHub</dd></div>
+          <div><dt>Status</dt><dd>Building WofY &amp; AI dev tooling</dd></div>
+        </dl>
+      </div>
+      <a class="hero__scroll" href="#about" aria-label="Scroll to about">↓</a>
+    </section>
+
+    <!-- ABOUT -->
+    <section class="section" id="about">
+      <div class="section__head">
+        <span class="section__kicker">01 — About</span>
+        <h2 class="section__title">Who I am</h2>
+      </div>
+      <div class="about">
+        <div class="about__col">
+          <p>
+            I'm <strong>Mareddy Sai Tejas</strong>, a final-year B.Tech student in
+            <strong>Computer Science &amp; Engineering (Cyber Security)</strong> at the Amrita School of
+            Computing, Coimbatore (batch 22UCYS). My work sits at the intersection of
+            <strong>security, systems and shipping product</strong>.
+          </p>
+          <p>
+            I like turning noisy problems into clean, reproducible systems — whether that's a
+            life-calendar lock-screen app in Kotlin, a fault-tolerant job queue in Java, or a
+            multi-source cricket data pipeline in Python. I keep my source public so the work speaks
+            for itself.
+          </p>
+          <p class="about__quote">
+            “Code, Secure, Repeat.” — my working philosophy.
+          </p>
+        </div>
+        <ul class="about__facts">
+          <li><span>📍</span> India</li>
+          <li><span>🎓</span> B.Tech CSE (Cyber Security), Amrita</li>
+          <li><span>🛡️</span> TIFAC-CORE Cyber Security major project</li>
+          <li><span>🤖</span> Exploring AI-assisted dev &amp; SRE agents</li>
+          <li><span>⚡</span> Java · Kotlin · Python · C++ · JS</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- WORK / PROJECTS -->
+    <section class="section" id="work">
+      <div class="section__head">
+        <span class="section__kicker">02 — Selected work</span>
+        <h2 class="section__title">Real projects, real source</h2>
+        <p class="section__lead">Each card links to its public repository. Live demos are linked where deployed.</p>
+      </div>
+
+      <div class="filters" role="tablist" aria-label="Filter projects">
+        <button class="filter is-active" data-filter="all">All</button>
+        <button class="filter" data-filter="mobile">Mobile</button>
+        <button class="filter" data-filter="data">Data / ML</button>
+        <button class="filter" data-filter="security">Security</button>
+        <button class="filter" data-filter="web">Web / Full-stack</button>
+      </div>
+
+      <div class="grid" id="grid">
+        <!-- WofY -->
+        <article class="card" data-tags="mobile">
+          <div class="card__top">
+            <span class="tag tag--kotlin">Kotlin</span>
+            <span class="badge badge--active">Active</span>
+          </div>
+          <h3 class="card__title">WofY — Wallpaper of the Year</h3>
+          <p class="card__desc">
+            An Android-native life-calendar lock-screen app that renders where you are in the year as
+            a quiet, glanceable grid. Built to be lightweight, offline-first and free of subscriptions,
+            ads and trackers.
+          </p>
+          <ul class="card__points">
+            <li>One render per update, then exits — minimal battery/memory cost</li>
+            <li>No always-on background services or analytics SDKs</li>
+            <li>Product-oriented: designed as something users pay for by value</li>
+          </ul>
+          <div class="card__foot">
+            <a class="link" href="https://github.com/mstejas610/WofY" target="_blank" rel="noopener noreferrer">Repository ↗</a>
+          </div>
+        </article>
+
+        <!-- IPL 2026 Pulse -->
+        <article class="card" data-tags="data">
+          <div class="card__top">
+            <span class="tag tag--python">Python</span>
+            <span class="badge badge--done">Shipped</span>
+          </div>
+          <h3 class="card__title">IPL 2026 Pulse</h3>
+          <p class="card__desc">
+            A production-style data pipeline that recovers ball-by-ball IPL 2026 data through layered
+            fetch fallbacks and powers a static analytics dashboard.
+          </p>
+          <ul class="card__points">
+            <li>Multi-source scraper: ESPN JSON → Playwright → CricAPI → HTML</li>
+            <li>Schema normalization + integrity checks (dupe/overs/ball sanity)</li>
+            <li>Analytics: phase splits, pressure, impact, economy; CSV + JSON export</li>
+          </ul>
+          <div class="card__foot">
+            <a class="link" href="https://github.com/mstejas610/IPL26" target="_blank" rel="noopener noreferrer">Repository ↗</a>
+          </div>
+        </article>
+
+        <!-- CyTutor -->
+        <article class="card" data-tags="security web">
+          <div class="card__top">
+            <span class="tag tag--sec">Cyber Security</span>
+            <span class="badge badge--team">Team · Major project</span>
+          </div>
+          <h3 class="card__title">CyTutor</h3>
+          <p class="card__desc">
+            A web platform for learning cyber security through hands-on challenges and gamified
+            learning paths — my B.Tech major project under TIFAC-CORE in Cyber Security, Amrita.
+          </p>
+          <ul class="card__points">
+            <li>Multi-page frontend: challenges, domains, leaderboard, dashboard</li>
+            <li>Built with a 4-person team; acknowledged by TIFAC-CORE</li>
+            <li>Front-end repos: Cy_Tutor &amp; Personal</li>
+          </ul>
+          <div class="card__foot">
+            <a class="link" href="https://github.com/mstejas610/CyTutor" target="_blank" rel="noopener noreferrer">Repository ↗</a>
+          </div>
+        </article>
+
+        <!-- QueueCTL -->
+        <article class="card" data-tags="web">
+          <div class="card__top">
+            <span class="tag tag--java">Java 17</span>
+            <span class="badge badge--done">Shipped</span>
+          </div>
+          <h3 class="card__title">QueueCTL — Job Queue System</h3>
+          <p class="card__desc">
+            A persistent background job queue in Java + Maven with retries, dead-letter handling and
+            safe concurrency — no external database required.
+          </p>
+          <ul class="card__points">
+            <li>Exponential-backoff retries + Dead Letter Queue for failures</li>
+            <li>File-locking guarantees each job runs exactly once</li>
+            <li>Disk-persistent; tested with JUnit 5</li>
+          </ul>
+          <div class="card__foot">
+            <a class="link" href="https://github.com/mstejas610/queue-ctl" target="_blank" rel="noopener noreferrer">Repository ↗</a>
+          </div>
+        </article>
+
+        <!-- Hackathon Tracker -->
+        <article class="card" data-tags="web data">
+          <div class="card__top">
+            <span class="tag tag--js">JS / Python</span>
+            <span class="badge badge--live">Live</span>
+          </div>
+          <h3 class="card__title">Hackathon Tracker 2025</h3>
+          <p class="card__desc">
+            A community-driven tracker of active &amp; upcoming hackathons, aggregated from DevPost and
+            MLH and refreshed automatically every 6 hours via GitHub Actions.
+          </p>
+          <ul class="card__points">
+            <li>Automated updates with no server to maintain</li>
+            <li>Filtering, search and live statistics on a responsive UI</li>
+            <li>Hosted on GitHub Pages</li>
+          </ul>
+          <div class="card__foot">
+            <a class="link" href="https://mstejas610.github.io/hackathon-tracker-2025/" target="_blank" rel="noopener noreferrer">Live site ↗</a>
+            <a class="link" href="https://github.com/mstejas610/hackathon-tracker-2025" target="_blank" rel="noopener noreferrer">Repository ↗</a>
+          </div>
+        </article>
+
+        <!-- Data Pipeline Dashboard -->
+        <article class="card" data-tags="data web">
+          <div class="card__top">
+            <span class="tag tag--python">Python</span>
+            <span class="badge badge--done">Shipped</span>
+          </div>
+          <h3 class="card__title">Data Analytics Platform</h3>
+          <p class="card__desc">
+            An end-to-end analytics system: cleans raw business CSVs, generates reports, serves them
+            through a FastAPI backend and visualizes them in a browser dashboard.
+          </p>
+          <ul class="card__points">
+            <li>Cleaning: dates, dupes, email validation, missing values</li>
+            <li>Reports: monthly / category / regional revenue, top customers</li>
+            <li>FastAPI delivery + chart frontend</li>
+          </ul>
+          <div class="card__foot">
+            <a class="link" href="https://github.com/mstejas610/data-pipeline-dashboard" target="_blank" rel="noopener noreferrer">Repository ↗</a>
+          </div>
+        </article>
+
+        <!-- Consumer Complaint Classifier -->
+        <article class="card" data-tags="data security">
+          <div class="card__top">
+            <span class="tag tag--ml">ML</span>
+            <span class="badge badge--done">Shipped</span>
+          </div>
+          <h3 class="card__title">Consumer Complaint Classifier</h3>
+          <p class="card__desc">
+            Multi-class text classification on 1M+ US consumer-complaint narratives (curated to ~380k
+            across 13 categories) using TF-IDF and compared classifiers.
+          </p>
+          <ul class="card__points">
+            <li>Models: Linear SVM, Random Forest, Naive Bayes, Logistic Regression</li>
+            <li>Reported accuracy, precision, recall, F1 + confusion matrix</li>
+            <li>Delivered as a reproducible notebook</li>
+          </ul>
+          <div class="card__foot">
+            <a class="link" href="https://github.com/mstejas610/task-5-kaiburr-datascience" target="_blank" rel="noopener noreferrer">Repository ↗</a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- SKILLS -->
+    <section class="section" id="skills">
+      <div class="section__head">
+        <span class="section__kicker">03 — Skills</span>
+        <h2 class="section__title">What I work with</h2>
+      </div>
+      <div class="skills">
+        <div class="skills__group">
+          <h3>Languages</h3>
+          <ul class="chips">
+            <li>Java</li><li>Kotlin</li><li>Python</li><li>C++</li><li>JavaScript</li><li>Bash</li>
+          </ul>
+        </div>
+        <div class="skills__group">
+          <h3>Web &amp; Frameworks</h3>
+          <ul class="chips">
+            <li>HTML / CSS</li><li>FastAPI</li><li>React</li><li>Express</li><li>Vanilla JS</li>
+          </ul>
+        </div>
+        <div class="skills__group">
+          <h3>Data &amp; ML</h3>
+          <ul class="chips">
+            <li>Pandas</li><li>scikit-learn</li><li>TF-IDF</li><li>BeautifulSoup</li><li>Playwright</li>
+          </ul>
+        </div>
+        <div class="skills__group">
+          <h3>Security &amp; DevOps</h3>
+          <ul class="chips">
+            <li>Cyber Security</li><li>Git / GitHub</li><li>GitHub Actions</li><li>CI/CD</li><li>Linux</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- EDUCATION / TIMELINE -->
+    <section class="section" id="edu">
+      <div class="section__head">
+        <span class="section__kicker">04 — Education &amp; trajectory</span>
+        <h2 class="section__title">Where I'm coming from</h2>
+      </div>
+      <ol class="timeline">
+        <li>
+          <span class="timeline__year">2022 — 2026</span>
+          <h3>B.Tech, Computer Science &amp; Engineering (Cyber Security)</h3>
+          <p>Amrita School of Computing, Amrita Vishwa Vidyapeetham, Coimbatore · Batch 22UCYS</p>
+        </li>
+        <li>
+          <span class="timeline__year">2025 — 2026</span>
+          <h3>CyTutor — B.Tech Major Project</h3>
+          <p>Cyber-security learning platform built under TIFAC-CORE in Cyber Security with a 4-person team.</p>
+        </li>
+        <li>
+          <span class="timeline__year">2026</span>
+          <h3>WofY &amp; AI dev tooling</h3>
+          <p>Shipping an Android product and exploring open-source agent/SRE tooling (OpenSRE, Promptfoo, career-ops).</p>
+        </li>
+      </ol>
+    </section>
+
+    <!-- CONTACT -->
+    <section class="section section--contact" id="contact">
+      <div class="section__head">
+        <span class="section__kicker">05 — Contact</span>
+        <h2 class="section__title">Let's build something</h2>
+      </div>
+      <p class="contact__lead">
+        Open to internships, collaborations and security/full-stack work. The fastest way to reach me
+        is email or LinkedIn.
+      </p>
+      <div class="contact__links">
+        <a class="btn btn--primary" href="mailto:mareddysai.tejas@gmail.com">Email me</a>
+        <a class="btn btn--ghost" href="https://www.linkedin.com/in/mareddy-sai-tejas/" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a>
+        <a class="btn btn--ghost" href="https://github.com/mstejas610" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>© <span id="year"></span> Mareddy Sai Tejas · Built with hand-written HTML/CSS/JS · <a href="https://github.com/mstejas610/mstejas610.github.io" target="_blank" rel="noopener noreferrer">source</a></p>
+  </footer>
+
+  <script src="assets/main.js" defer></script>
+</body>
+</html>
