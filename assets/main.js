@@ -1,10 +1,26 @@
-// Portfolio interactions: project filtering + active nav state + footer year
+// Portfolio interactions: mobile menu, project filtering, active nav, footer year
 (function () {
   "use strict";
 
   // Footer year
   var yearEl = document.getElementById("year");
   if (yearEl) yearEl.textContent = new Date().getFullYear();
+
+  // Mobile menu
+  var toggle = document.getElementById("navToggle");
+  var menu = document.getElementById("navmenu");
+  if (toggle && menu) {
+    function setMenu(open) {
+      menu.classList.toggle("is-open", open);
+      toggle.setAttribute("aria-expanded", open ? "true" : "false");
+    }
+    toggle.addEventListener("click", function () {
+      setMenu(!menu.classList.contains("is-open"));
+    });
+    menu.querySelectorAll("a").forEach(function (a) {
+      a.addEventListener("click", function () { setMenu(false); });
+    });
+  }
 
   // Project filtering
   var filters = document.querySelectorAll(".filter");
@@ -23,10 +39,11 @@
     });
   });
 
-  // Active nav link on scroll
+  // Active nav link on scroll (desktop only)
+  var isDesktop = window.matchMedia("(min-width: 761px)").matches;
   var sections = document.querySelectorAll("main section[id]");
   var navLinks = document.querySelectorAll(".nav__links a");
-  if ("IntersectionObserver" in window && sections.length && navLinks.length) {
+  if (isDesktop && "IntersectionObserver" in window && sections.length && navLinks.length) {
     var map = {};
     navLinks.forEach(function (a) {
       var id = a.getAttribute("href").slice(1);
