@@ -3,461 +3,298 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Mareddy Sai Tejas — A Monograph in Code</title>
-<meta name="description" content="Mareddy Sai Tejas — Cyber Security Engineer & builder. An editorial monograph of real, verifiable work: Android, data pipelines, security tooling." />
-<meta name="author" content="Mareddy Sai Tejas" />
-<meta name="theme-color" content="#05140A" />
-<meta property="og:title" content="Mareddy Sai Tejas — A Monograph in Code" />
-<meta property="og:description" content="Cyber-security undergrad who builds. Real, verifiable projects, presented as a scrolling monograph." />
-<meta property="og:image" content="https://mstejas610.github.io/assets/img/hero.jpg" />
-<meta property="og:type" content="website" />
-<link rel="canonical" href="https://mstejas610.github.io/" />
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%2305140A'/%3E%3Ctext x='16' y='22' font-family='monospace' font-size='15' font-weight='700' fill='%23C9A227' text-anchor='middle'%3EST%3C/text%3E%3C/svg%3E" />
+<title>Mareddy Sai Tejas — Cyber Security Engineer</title>
+<meta name="description" content="Mareddy Sai Tejas — Cyber Security Engineer & builder. Android, data pipelines, security tooling. B.Tech CSE (Cyber Security), Amrita Coimbatore.">
+<meta name="author" content="Mareddy Sai Tejas">
+<meta name="theme-color" content="#ffffff">
+<meta property="og:title" content="Mareddy Sai Tejas — Cyber Security Engineer">
+<meta property="og:description" content="Builder in Android, data pipelines & security tooling. Every project links to its public repo.">
+<meta property="og:image" content="https://mstejas610.github.io/assets/img/hero.jpg">
+<meta property="og:type" content="website">
+<link rel="canonical" href="https://mstejas610.github.io/">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%23111'/%3E%3Ctext x='16' y='22' font-family='monospace' font-size='13' font-weight='700' fill='white' text-anchor='middle'%3EST%3C/text%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..600;1,9..144,300..500&family=Inter:wght@300;400;500;600&family=JetBrains+Mono:wght@400;500&display=swap">
-<script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
-<script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js"></script>
-<script src="https://cdn.jsdelivr.net/npm/lenis@1.3.13/dist/lenis.min.js"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="assets/styles.css">
 </head>
 <body>
+<a class="skip" href="#main">Skip to content</a>
 
-<canvas class="cursor-canvas" id="cursor-canvas" aria-hidden="true"></canvas>
-
-<header class="running-head">
-  <span>MAREDDY SAI TEJAS</span>
-  <span id="running-section">MONOGRAPH · IN CODE</span>
-  <span>P. <span id="page-num">008</span></span>
+<!-- header -->
+<header class="site-header">
+  <div class="site-header__inner">
+    <div class="site-header__left">
+      <span class="site-header__hi">hi</span>
+      <a class="site-header__brand" href="#"><span class="brand-accent">SAI TEJAS</span> — home</a>
+    </div>
+    <nav class="site-header__nav" aria-label="Primary">
+      <a href="#projects">Projects</a>
+      <a href="#contact">Contact</a>
+      <button class="nav-search" id="cmdkTrigger" type="button" aria-label="Open command menu">
+        <span>Search</span><kbd>⌘K</kbd>
+      </button>
+      <button class="theme-toggle" id="themeToggle" type="button" aria-label="Toggle theme" title="Toggle theme">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="5"/><path d="M12 1v2M12 21v2M4.2 4.2l1.4 1.4M18.4 18.4l1.4 1.4M1 12h2M21 12h2M4.2 19.8l1.4-1.4M18.4 5.6l1.4-1.4"/></svg>
+      </button>
+      <button class="nav-burger" id="burger" type="button" aria-label="Menu" aria-expanded="false">≡</button>
+    </nav>
+  </div>
+  <div class="mobile-drawer" id="mobileDrawer">
+    <a href="#projects">Projects</a>
+    <a href="#contact">Contact</a>
+    <a href="https://github.com/mstejas610" target="_blank" rel="noopener">GitHub</a>
+    <a href="mailto:mareddysai.tejas@gmail.com">Email</a>
+  </div>
 </header>
 
-<!-- ========== HERO ========== -->
-<section class="hero" id="hero">
-  <div class="hero__media">
-    <div class="hero__img-wrap"><img src="assets/img/hero.jpg" alt="Dark foliage rendered in deep green" fetchpriority="high"></div>
-    <div class="hero__veil"></div>
+<!-- cmdk -->
+<div class="cmdk-overlay" id="cmdkOverlay" aria-hidden="true">
+  <div class="cmdk" role="dialog" aria-modal="true" aria-label="Command menu">
+    <div class="cmdk__search">
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="11" cy="11" r="7"/><path d="M20 20L16 16"/></svg>
+      <input id="cmdkInput" type="text" placeholder="Search — jump to a section or open a link…" autocomplete="off">
+      <kbd class="cmdk__esc">ESC</kbd>
+    </div>
+    <div class="cmdk__list" id="cmdkList" role="listbox">
+      <button data-action="scroll" data-target="#top">Home</button>
+      <button data-action="scroll" data-target="#about">About</button>
+      <button data-action="scroll" data-target="#experience">Experience</button>
+      <button data-action="scroll" data-target="#projects">Projects</button>
+      <button data-action="scroll" data-target="#skills">Skills</button>
+      <button data-action="link" data-href="https://github.com/mstejas610/WofY">WofY — GitHub</button>
+      <button data-action="link" data-href="https://github.com/mstejas610/IPL26">IPL 2026 Pulse — GitHub</button>
+      <button data-action="link" data-href="https://github.com/mstejas610/CyTutor">CyTutor — GitHub</button>
+      <button data-action="link" data-href="https://github.com/mstejas610/queue-ctl">QueueCTL — GitHub</button>
+      <button data-action="link" data-href="mailto:mareddysai.tejas@gmail.com">Send email</button>
+      <button data-action="link" data-href="https://www.linkedin.com/in/mareddy-sai-tejas/">LinkedIn</button>
+    </div>
+    <div class="cmdk__hint">Jump to a page, open a link, or change a setting.</div>
   </div>
-  <div class="hero__meta-top">
-    <span>VOL. I / MONOGRAPH</span>
-    <span>FINAL-YEAR · B.TECH CSE</span>
-    <span>2022 — 2026</span>
-  </div>
-
-  <div class="hero__title">
-    <div class="hero__name hero__name--line1" data-word="MAREDDY">
-      <span>M</span><span>A</span><span>R</span><span>E</span><span>D</span><span>D</span><span>Y</span>
-    </div>
-    <div class="hero__name hero__name--line2" data-word="SAITEJAS">
-      <span>S</span><span>A</span><span>I</span><span>T</span><span>E</span><span>J</span><span>A</span><span>S</span>
-    </div>
-    <div class="hero__byline">
-      <span class="hero__rule"></span>
-      <span>Cyber Security · Android · Data · Systems</span>
-      <span class="hero__rule"></span>
-    </div>
-  </div>
-
-  <div class="hero__meta-bottom">
-    <span>AMRITA · COIMBATORE</span>
-    <span class="hero__scroll-cue">↓ BEGIN READING</span>
-    <span>SET IN FRAUNCES &amp; INTER</span>
-  </div>
-</section>
-
-<!-- ========== DIVIDER I ========== -->
-<div class="divider"><span class="divider__roman">I</span><span>— Preface —</span></div>
-
-<!-- ========== MANIFESTO ========== -->
-<section class="manifesto reveal">
-  <div class="manifesto__header">
-    <span class="eyebrow">A NOTE FROM THE BUILDER</span>
-    <h2 class="manifesto__title">A student who refuses <em>to leave the work unseen.</em></h2>
-  </div>
-  <div class="manifesto__body">
-    <p>This volume collects the work of a final-year B.Tech in Computer Science &amp; Engineering (Cyber Security) — built across coursework, a major project, and a long string of repositories that never asked for permission. The briefs, mostly, were my own: an Android lock-screen that respects attention; a data pipeline that survives a flaky upstream; a job queue with no database to babysit. The answer, each time, was the same instinct — <em>ship it public, so the work is auditable and not aspirational.</em></p>
-    <p>There is no house style here. There are house <em>habits</em>: a preference for the reproducible over the impressive, for the offline-first over the always-on, for the honest "here is the repo" over the polished screenshot. I keep the source open because a claim without a link is just a claim. Everything between these covers is real, and every project ends in a URL you can open.</p>
-    <p>What follows is offered without exaggeration. The work is not for every recruiter. It was never meant to be.</p>
-  </div>
-  <div class="manifesto__sig">
-    Mareddy Sai Tejas<br>
-    <span style="font-size:.85rem;opacity:.6;font-style:normal;font-family:var(--mono);letter-spacing:.2em;text-transform:uppercase;color:var(--ivory);">Amrita School of Computing · 2026</span>
-  </div>
-</section>
-
-<!-- ========== DIVIDER II ========== -->
-<div class="divider"><span class="divider__roman">II</span><span>— Contents —</span></div>
-
-<!-- ========== INDEX ========== -->
-<section class="index reveal">
-  <div class="index__header">
-    <span class="eyebrow">FIVE BUILDS, 2024–2026</span>
-    <h2 class="index__title">Contents</h2>
-  </div>
-  <ul class="index__list">
-    <li class="index__entry"><span class="index__num">01 ——</span><span class="index__name">WofY</span><span class="index__cat">Android · Kotlin</span><span class="index__page">P. 042</span></li>
-    <li class="index__entry"><span class="index__num">02 ——</span><span class="index__name">IPL 2026 Pulse</span><span class="index__cat">Data Pipeline · Python</span><span class="index__page">P. 068</span></li>
-    <li class="index__entry"><span class="index__num">03 ——</span><span class="index__name">CyTutor</span><span class="index__cat">Cyber-Sec Platform</span><span class="index__page">P. 094</span></li>
-    <li class="index__entry"><span class="index__num">04 ——</span><span class="index__name">QueueCTL</span><span class="index__cat">Job Queue · Java 17</span><span class="index__page">P. 122</span></li>
-    <li class="index__entry"><span class="index__num">05 ——</span><span class="index__name">Data Analytics Platform</span><span class="index__cat">Pipeline · FastAPI</span><span class="index__page">P. 158</span></li>
-  </ul>
-</section>
-
-<!-- ========== DIVIDER III ========== -->
-<div class="divider"><span class="divider__roman">III</span><span>— Selected Work —</span></div>
-
-<!-- ========== SPREAD 01: WofY ========== -->
-<section class="spread spread--wofy" data-spread="01" data-section="WofY">
-  <div class="spread__inner">
-    <div class="spread__head"><span>MAREDDY SAI TEJAS / MONOGRAPH I</span><span>CHAPTER 01 — WOFY</span><span>P. 042—067</span></div>
-    <div class="spread__chapter-wrap"><div class="spread__chapter">01</div><div class="spread__chapter-label">WofY<small>Wallpaper of the Year · Android · 2026</small></div></div>
-    <h3 class="spread__title">A lock-screen that reminds you time matters.</h3>
-    <p class="spread__sub">An Android-native life-calendar: a glanceable grid showing where you are in the year. Lightweight, offline-first, no subscriptions, no trackers — built to respect attention, not harvest it.</p>
-    <div class="spread__meta">
-      <div class="spread__meta-item"><span class="label">Stack</span><span class="value">Kotlin</span></div>
-      <div class="spread__meta-item"><span class="label">Year</span><span class="value">2026</span></div>
-      <div class="spread__meta-item"><span class="label">Status</span><span class="value">Active build</span></div>
-      <div class="spread__meta-item"><span class="label">Privacy</span><span class="value">No trackers</span></div>
-    </div>
-    <div class="spread__layout">
-      <div class="spread__col-text">
-        <div class="spread__body">
-          <p>Most lock-screen apps hide basic function behind a subscription. WofY does the opposite — one render per update, then it exits. No always-running services, no analytics SDKs, no battery drain for a static visual.</p>
-          <p>The mark below is generative: a life-calendar grid that draws itself once, on entrance, and then stays still. The product's whole argument is restraint.</p>
-          <div class="spread__pullquote">The lock screen is glanced at dozens of times a day. WofY respects that attention.</div>
-          <p>It is the build I am proudest of, because the hard part was what I left out.</p>
-        </div>
-      </div>
-      <div class="spread__col-visual">
-        <div class="logo-display">
-          <span class="logo-display__corner logo-display__corner--tl">— PL. 01.A</span>
-          <span class="logo-display__corner logo-display__corner--tr">WOFY / MARK</span>
-          <span class="logo-display__corner logo-display__corner--bl">LIFE CALENDAR</span>
-          <span class="logo-display__corner logo-display__corner--br">2026</span>
-          <svg class="logo-display__svg" viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg">
-            <g class="logo-paths" stroke="#C9A227" stroke-width="1.2" fill="none" stroke-linecap="square">
-              <rect x="20" y="20" width="160" height="160" />
-              <line x1="20" y1="73" x2="180" y2="73" /><line x1="20" y1="126" x2="180" y2="126" />
-              <line x1="73" y1="20" x2="73" y2="180" /><line x1="126" y1="20" x2="126" y2="180" />
-              <circle cx="73" cy="73" r="6" fill="#C9A227" stroke="none" />
-              <circle cx="126" cy="126" r="6" fill="#C9A227" stroke="none" />
-              <rect x="20" y="20" width="53" height="53" stroke="#8FBC8F" />
-            </g>
-          </svg>
-          <div class="logo-grid">
-            <div class="logo-grid__item"><svg viewBox="0 0 60 60"><g class="logo-paths" stroke="#C9A227" stroke-width="1" fill="none"><rect x="8" y="8" width="44" height="44"/><line x1="8" y1="30" x2="52" y2="30"/><line x1="30" y1="8" x2="30" y2="52"/></g></svg></div>
-            <div class="logo-grid__item"><svg viewBox="0 0 60 60"><g class="logo-paths" stroke="#C9A227" stroke-width="1" fill="none"><rect x="8" y="8" width="44" height="44"/><circle cx="30" cy="30" r="14"/></g></svg></div>
-            <div class="logo-grid__item"><svg viewBox="0 0 60 60"><g class="logo-paths" stroke="#C9A227" stroke-width="1" fill="none"><rect x="8" y="8" width="44" height="44"/><line x1="8" y1="22" x2="52" y2="38"/></g></svg></div>
-            <div class="logo-grid__item"><svg viewBox="0 0 60 60"><g class="logo-paths" stroke="#C9A227" stroke-width="1" fill="none"><rect x="8" y="8" width="44" height="44"/><line x1="8" y1="38" x2="52" y2="22"/></g></svg></div>
-          </div>
-        </div>
-        <div class="spread__caption"><span>Pl. 01.A — Life-calendar mark, generative grid</span><a class="spread__link" href="https://github.com/mstejas610/WofY" target="_blank" rel="noopener noreferrer">Repository ↗</a></div>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- ========== SPREAD 02: IPL ========== -->
-<section class="spread spread--ipl" data-spread="02" data-section="IPL 2026 Pulse">
-  <div class="spread__inner">
-    <div class="spread__head"><span>MAREDDY SAI TEJAS / MONOGRAPH I</span><span>CHAPTER 02 — IPL 2026 PULSE</span><span>P. 068—093</span></div>
-    <div class="spread__chapter-wrap"><div class="spread__chapter">02</div><div class="spread__chapter-label">IPL 2026 Pulse<small>Data Pipeline · Python · 2026</small></div></div>
-    <h3 class="spread__title">Ball-by-ball cricket data, recovered from a flaky web.</h3>
-    <p class="spread__sub">A production-style pipeline that scrapes IPL 2026 through layered fallbacks, normalizes it, validates integrity, and powers a static analytics dashboard — reproducible, not hand-curated.</p>
-    <div class="spread__meta">
-      <div class="spread__meta-item"><span class="label">Stack</span><span class="value">Python</span></div>
-      <div class="spread__meta-item"><span class="label">Year</span><span class="value">2026</span></div>
-      <div class="spread__meta-item"><span class="label">Sources</span><span class="value">4 fallbacks</span></div>
-      <div class="spread__meta-item"><span class="label">Output</span><span class="value">CSV + JSON</span></div>
-    </div>
-    <div class="spread__layout">
-      <div class="spread__image-block"><img src="assets/img/d1.jpg" alt="Code and terminal on a dark screen"><div class="spread__image-meta"><span>PL. 02.A — SCRAPER CORE</span><span>PYTHON · PLAYWRIGHT</span></div></div>
-      <div class="spread__col-text">
-        <div class="spread__body">
-          <p>One true source (ESPN hidden JSON) for ball-by-ball data, with a Playwright interception fallback, a CricAPI discovery fallback, and an HTML scrape as last resort. The pipeline normalizes every delivery into one schema and checks integrity — duplicates, overs, ball sanity — before it writes a thing.</p>
-          <div class="spread__pullquote">Hand-curated data lies still. A pipeline that re-runs tells you the truth on demand.</div>
-          <p>Result: season and player analytics — phase splits, pressure, impact, economy — exported as CSV and JSON, surfaced in a framework-free dashboard.</p>
-        </div>
-        <div class="spread__caption"><span>Pl. 02.A — Multi-source scraper</span><a class="spread__link" href="https://github.com/mstejas610/IPL26" target="_blank" rel="noopener noreferrer">Repository ↗</a></div>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- ========== SPREAD 03: CyTutor ========== -->
-<section class="spread spread--cytutor" data-spread="03" data-section="CyTutor">
-  <div class="spread__inner">
-    <div class="spread__head"><span>MAREDDY SAI TEJAS / MONOGRAPH I</span><span>CHAPTER 03 — CYTUTOR</span><span>P. 094—121</span></div>
-    <div class="spread__chapter-wrap"><div class="spread__chapter">03</div><div class="spread__chapter-label">CyTutor<small>Cyber-Security Platform · Major Project</small></div></div>
-    <h3 class="spread__title">Learning security by doing, not by slide.</h3>
-    <p class="spread__sub">A web platform for hands-on cyber-security challenges and gamified learning paths — my B.Tech major project under TIFAC-CORE in Cyber Security, built with a four-person team.</p>
-    <div class="spread__meta">
-      <div class="spread__meta-item"><span class="label">Scope</span><span class="value">Major project</span></div>
-      <div class="spread__meta-item"><span class="label">Team</span><span class="value">4 students</span></div>
-      <div class="spread__meta-item"><span class="label">Year</span><span class="value">2025—26</span></div>
-      <div class="spread__meta-item"><span class="label">Backing</span><span class="value">TIFAC-CORE</span></div>
-    </div>
-    <div class="spread__body" style="max-width:760px;">
-      <p>CyTutor turns security coursework into challenge boards: domains, leaderboards, and learning paths. The spacing of each module card below tightens as its depth rises — a small typographic argument that harder material deserves less air.</p>
-    </div>
-    <div class="modules">
-      <div class="module" style="--ls:.18em"><span class="module__n">M.01</span><span class="module__t">Web Exploitation</span></div>
-      <div class="module" style="--ls:.12em"><span class="module__n">M.02</span><span class="module__t">Network Defense</span></div>
-      <div class="module" style="--ls:.08em"><span class="module__n">M.03</span><span class="module__t">Cryptography</span></div>
-      <div class="module" style="--ls:.04em"><span class="module__n">M.04</span><span class="module__t">Forensics &amp; Response</span></div>
-      <div class="module" style="--ls:.0em"><span class="module__n">M.05</span><span class="module__t">Secure Systems Design</span></div>
-    </div>
-    <div class="spread__caption"><span>Pl. 03.A — Learning modules, spacing tied to depth</span><a class="spread__link" href="https://github.com/mstejas610/CyTutor" target="_blank" rel="noopener noreferrer">Repository ↗</a></div>
-  </div>
-</section>
-
-<!-- ========== SPREAD 04: QueueCTL ========== -->
-<section class="spread spread--queue" data-spread="04" data-section="QueueCTL">
-  <div class="spread__inner">
-    <div class="spread__head"><span>MAREDDY SAI TEJAS / MONOGRAPH I</span><span>CHAPTER 04 — QUEUECTL</span><span>P. 122—157</span></div>
-    <div class="spread__chapter-wrap"><div class="spread__chapter">04</div><div class="spread__chapter-label">QueueCTL<small>Job Queue · Java 17 · 2026</small></div></div>
-    <h3 class="spread__title">A job queue with no database to babysit.</h3>
-    <p class="spread__sub">A persistent background job queue in Java + Maven: exponential-backoff retries, a dead-letter queue, and file-locked exactly-once execution. Disk-persistent, JUnit-tested.</p>
-    <div class="spread__meta">
-      <div class="spread__meta-item"><span class="label">Stack</span><span class="value">Java 17 · Maven</span></div>
-      <div class="spread__meta-item"><span class="label">Retries</span><span class="value">Exp. backoff</span></div>
-      <div class="spread__meta-item"><span class="label">Safety</span><span class="value">Exactly-once</span></div>
-      <div class="spread__meta-item"><span class="label">Tests</span><span class="value">JUnit 5</span></div>
-    </div>
-    <div class="specimen-stage">
-      <span class="specimen-stage__corner specimen-stage__corner--tl">— PLATE 04.A —</span>
-      <span class="specimen-stage__corner specimen-stage__corner--br">QUEUECTL · 240PT</span>
-      <div class="specimen-stage__glyph">&gt;<em>_</em></div>
-      <div class="specimen-stage__caption">— one dependency, no external store, file-locked —</div>
-    </div>
-    <div class="spread__body" style="max-width:760px;">
-      <p>QueueCTL remembers jobs across restarts, runs workers in parallel, retries failures with increasing delay, and routes permanently-failed work to a Dead Letter Queue. File locking guarantees each job runs exactly once — no Redis, no Postgres, just the filesystem and Java.</p>
-      <div class="spread__pullquote">The best infrastructure is the kind you forget is running.</div>
-    </div>
-    <div class="spread__caption"><span>Pl. 04.A — Single-glyph specimen</span><a class="spread__link" href="https://github.com/mstejas610/queue-ctl" target="_blank" rel="noopener noreferrer">Repository ↗</a></div>
-  </div>
-</section>
-
-<!-- ========== SPREAD 05: Data Analytics ========== -->
-<section class="spread spread--data" data-spread="05" data-section="Data Analytics Platform">
-  <div class="spread__inner">
-    <div class="spread__head"><span>MAREDDY SAI TEJAS / MONOGRAPH I</span><span>CHAPTER 05 — DATA ANALYTICS PLATFORM</span><span>P. 158—197</span></div>
-    <div class="spread__chapter-wrap"><div class="spread__chapter">05</div><div class="spread__chapter-label">Data Analytics Platform<small>Pipeline · FastAPI · 2024</small></div></div>
-    <h3 class="spread__title">Raw CSV in, queryable dashboard out.</h3>
-    <p class="spread__sub">An end-to-end system: cleans business data, generates reports, serves them through a FastAPI backend, and visualizes them in a browser dashboard. Reproducible, modular, real-world.</p>
-    <div class="spread__meta">
-      <div class="spread__meta-item"><span class="label">Clean</span><span class="value">Dates · dupes</span></div>
-      <div class="spread__meta-item"><span class="label">Reports</span><span class="value">Revenue · regions</span></div>
-      <div class="spread__meta-item"><span class="label">API</span><span class="value">FastAPI</span></div>
-      <div class="spread__meta-item"><span class="label">UI</span><span class="value">Charts</span></div>
-    </div>
-    <div class="spread__layout">
-      <div class="spread__col-visual">
-        <div class="book-mockup">
-          <div><div class="book-mockup__title">The Book<br>of <em>Pipelines</em></div><div class="book-mockup__sub">— from raw row to readable chart —</div></div>
-          <div class="book-mockup__spread">
-            <div class="book-mockup__col">Cleans dates, removes duplicate customers, validates email, normalizes order status, fills missing values — then writes processed CSVs the reports are built from. Reproducible on every run.</div>
-            <div class="book-mockup__col">Monthly, category, and regional revenue; top-customer reports; served through FastAPI and drawn as charts in the browser. The whole path, one command away.</div>
-          </div>
-          <div class="book-mockup__footer"><span>PYTHON · FASTAPI</span><span>P. 158</span></div>
-        </div>
-        <div class="spread__caption"><span>Pl. 05.A — Pipeline as a book</span><a class="spread__link" href="https://github.com/mstejas610/data-pipeline-dashboard" target="_blank" rel="noopener noreferrer">Repository ↗</a></div>
-      </div>
-      <div class="spread__col-text">
-        <div class="spread__body">
-          <p>A compact full-stack analytics system that moves raw input through cleaning, transformation, reporting, API delivery, and visualization. The project simulates a practical pipeline where the data is reliable because the steps are explicit.</p>
-          <div class="spread__pullquote">A dashboard is only as honest as the cleaning step nobody sees.</div>
-          <p>Front-end charts, back-end endpoints with basic error handling, and a reproducible cleaning stage — the kind of thing that looks simple because the work was done early.</p>
-        </div>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- ========== DIVIDER IV ========== -->
-<div class="divider"><span class="divider__roman">IV</span><span>— Stack, loose —</span></div>
-
-<!-- ========== TYPE SPECIMENS — DRAGGABLE ========== -->
-<div class="section-head reveal">
-  <div class="section-head__num">— IV —</div>
-  <h2 class="section-head__title">The stack, <em>loose on the desk.</em></h2>
-  <p class="section-head__sub">Languages I reach for. Drag to rearrange. Scroll while hovering to scale.</p>
 </div>
-<section class="specimens">
-  <div class="specimens__desk" id="specimens-desk">
-    <span class="specimens__hint">↑ <span>DRAG</span> · SCROLL TO SCALE · ↓</span>
-    <div class="specimen" style="left:6%;top:12%" data-id="01"><div class="specimen__paper"><div class="specimen__head"><span>NO. 01 / MOBILE</span><span>KOTLIN</span></div><div class="specimen__aa">K<em>o</em></div><div class="specimen__alphabet">val · fun · class<br>sealed · flow<br>composable UI</div><div class="specimen__footer"><span>ANDROID</span><span class="specimen__download">SPEC</span></div></div></div>
-    <div class="specimen" style="left:36%;top:8%" data-id="02"><div class="specimen__paper"><div class="specimen__head"><span>NO. 02 / JVM</span><span>JAVA 17</span></div><div class="specimen__aa">J<em>a</em></div><div class="specimen__alphabet">record · sealed<br>switch expr<br>virtual threads</div><div class="specimen__footer"><span>BACKEND</span><span class="specimen__download">SPEC</span></div></div></div>
-    <div class="specimen" style="left:64%;top:18%" data-id="03"><div class="specimen__paper"><div class="specimen__head"><span>NO. 03 / DATA</span><span>PYTHON</span></div><div class="specimen__aa">P<em>y</em></div><div class="specimen__alphabet">pandas · sklearn<br>TF-IDF · bs4<br>playwright</div><div class="specimen__footer"><span>PIPELINES</span><span class="specimen__download">SPEC</span></div></div></div>
-    <div class="specimen" style="left:18%;top:50%" data-id="04"><div class="specimen__paper"><div class="specimen__head"><span>NO. 04 / SYSTEMS</span><span>C++</span></div><div class="specimen__aa">C<em>++</em></div><div class="specimen__alphabet">vectors · STL<br>RAII · templates<br>low-level</div><div class="specimen__footer"><span>COURSEWORK</span><span class="specimen__download">SPEC</span></div></div></div>
-    <div class="specimen" style="left:50%;top:54%" data-id="05"><div class="specimen__paper"><div class="specimen__head"><span>NO. 05 / WEB</span><span>JS</span></div><div class="specimen__aa">J<em>s</em></div><div class="specimen__alphabet">DOM · fetch<br>modules · events<br>vanilla</div><div class="specimen__footer"><span>FRONTEND</span><span class="specimen__download">SPEC</span></div></div></div>
-    <div class="specimen" style="left:74%;top:52%" data-id="06"><div class="specimen__paper"><div class="specimen__head"><span>NO. 06 / SHELL</span><span>BASH</span></div><div class="specimen__aa">$<em>_</em></div><div class="specimen__alphabet">cron · pipe<br>grep · ssh<br>ci</div><div class="specimen__footer"><span>OPS</span><span class="specimen__download">SPEC</span></div></div></div>
-  </div>
-</section>
 
-<!-- ========== DIVIDER V ========== -->
-<div class="divider"><span class="divider__roman">V</span><span>— Palette —</span></div>
+<main id="main">
+  <!-- HERO -->
+  <section class="hero" id="top">
+    <div class="hero__photos">
+      <img class="hero__avatar hero__avatar--a" src="assets/img/hero.jpg" alt="Sai Tejas — portrait placeholder" width="112" height="112">
+      <img class="hero__avatar hero__avatar--b" src="assets/img/p2.jpg" alt="" width="96" height="96" aria-hidden="true">
+    </div>
+    <h1 class="hero__name">Mareddy Sai Tejas</h1>
+    <p class="hero__subtitle">
+      <span>Cyber Security Engineer</span>
+      <span class="dot">·</span>
+      <span>Product &amp; Systems Builder</span>
+      <span class="dot">·</span>
+      <span>Android · Data · Security</span>
+    </p>
+    <div class="hero__ctas">
+      <a class="btn btn--primary" href="mailto:mareddysai.tejas@gmail.com">Send an email</a>
+      <a class="btn btn--ghost" href="#contact">Book a call →</a>
+    </div>
+    <p class="hero__micro">B.Tech CSE (Cyber Security) · Amrita Coimbatore · 2022—2026 · <span class="mono">Available for internships</span></p>
+  </section>
 
-<!-- ========== PALETTE FILM-STRIP ========== -->
-<section class="palette" id="palette" data-section="Stack Palette">
-  <div class="palette__head">
-    <div><span class="eyebrow">FILM STRIP · 10 FRAMES</span><h2 class="palette__title">The studio <em>palette</em>.</h2></div>
-    <div class="palette__count"><span id="palette-current">01</span> / 10<br><span style="opacity:.6">SCROLL TO ADVANCE</span></div>
-  </div>
-  <div class="palette__progress"><div class="palette__progress-bar" id="palette-bar"></div></div>
-  <div class="palette__progress-label">FRAME 01 — JUNGLE DEEP</div>
-  <div class="palette__progress-label palette__progress-label--right" id="palette-frame-name">JUNGLE DEEP</div>
-  <div class="filmstrip" id="filmstrip">
-    <div class="filmframe" style="--swatch:#05140A"><div class="filmframe__swatch"></div><div class="filmframe__num">FRAME 01</div><div class="filmframe__name">Jungle Deep</div><div class="filmframe__hex">#05140A</div><div class="filmframe__pant"><span>BASE · NIGHT</span><span>00-01</span></div></div>
-    <div class="filmframe" style="--swatch:#0D2818"><div class="filmframe__swatch"></div><div class="filmframe__num">FRAME 02</div><div class="filmframe__name">Jungle Primary</div><div class="filmframe__hex">#0D2818</div><div class="filmframe__pant"><span>BASE COAT</span><span>00-02</span></div></div>
-    <div class="filmframe" style="--swatch:#1A4D2E"><div class="filmframe__swatch"></div><div class="filmframe__num">FRAME 03</div><div class="filmframe__name">Jungle Secondary</div><div class="filmframe__hex">#1A4D2E</div><div class="filmframe__pant"><span>DEEP ACCENT</span><span>00-03</span></div></div>
-    <div class="filmframe" style="--swatch:#8FBC8F"><div class="filmframe__swatch"></div><div class="filmframe__num">FRAME 04</div><div class="filmframe__name">Moss</div><div class="filmframe__hex">#8FBC8F</div><div class="filmframe__pant"><span>SOFT ACCENT</span><span>00-04</span></div></div>
-    <div class="filmframe" style="--swatch:#B8860B"><div class="filmframe__swatch"></div><div class="filmframe__num">FRAME 05</div><div class="filmframe__name">Gold Dark</div><div class="filmframe__hex">#B8860B</div><div class="filmframe__pant"><span>FOIL · DEBOSSED</span><span>00-05</span></div></div>
-    <div class="filmframe" style="--swatch:#C9A227"><div class="filmframe__swatch"></div><div class="filmframe__num">FRAME 06</div><div class="filmframe__name">Gold</div><div class="filmframe__hex">#C9A227</div><div class="filmframe__pant"><span>FOIL · PRIMARY</span><span>00-06</span></div></div>
-    <div class="filmframe" style="--swatch:#D4AF37"><div class="filmframe__swatch"></div><div class="filmframe__num">FRAME 07</div><div class="filmframe__name">Gold Light</div><div class="filmframe__hex">#D4AF37</div><div class="filmframe__pant"><span>HIGHLIGHT</span><span>00-07</span></div></div>
-    <div class="filmframe" style="--swatch:#F5F5DC"><div class="filmframe__swatch"></div><div class="filmframe__num">FRAME 08</div><div class="filmframe__name">Ivory</div><div class="filmframe__hex">#F5F5DC</div><div class="filmframe__pant"><span>TYPE · BODY</span><span>00-08</span></div></div>
-    <div class="filmframe" style="--swatch:#c9b89e"><div class="filmframe__swatch"></div><div class="filmframe__num">FRAME 09</div><div class="filmframe__name">Sand</div><div class="filmframe__hex">#c9b89e</div><div class="filmframe__pant"><span>WARM ZONE</span><span>00-09</span></div></div>
-    <div class="filmframe" style="--swatch:#b16a48"><div class="filmframe__swatch"></div><div class="filmframe__num">FRAME 10</div><div class="filmframe__name">Terracotta</div><div class="filmframe__hex">#b16a48</div><div class="filmframe__pant"><span>WARNING</span><span>00-10</span></div></div>
-  </div>
-</section>
+  <!-- ABOUT -->
+  <section class="section" id="about" data-section="About">
+    <h2 class="section__eyebrow">About</h2>
+    <ul class="about-list">
+      <li>I'm Sai Tejas — a design-minded <strong>builder</strong> who ships verifiable work. No deckware, no vapor: every claim ends in a public repo.</li>
+      <li>I build end-to-end with <strong>Kotlin, Java, Python &amp; vanilla JS</strong> — from Android lock-screens that respect attention to Python pipelines that survive flaky upstreams.</li>
+      <li>On the security side I work with applied <strong>networks, systems &amp; crypto</strong> — with a bias toward offline-first, reproducible, and honest tooling.</li>
+    </ul>
+  </section>
 
-<!-- ========== DIVIDER VI ========== -->
-<div class="divider"><span class="divider__roman">VI</span><span>— The why —</span></div>
+  <!-- CONNECT -->
+  <section class="section section--tight">
+    <h2 class="section__eyebrow">Connect</h2>
+    <div class="connect">
+      <a class="connect__link" href="https://drive.google.com/file/d/15l1MU4SVFpC7BaRMF0iH-J9qz_SxlEC_/view?usp=drive_link" target="_blank" rel="noopener">Resume ↗</a>
+      <a class="connect__link" href="#contact">Contact ↗</a>
+      <a class="connect__link" href="https://github.com/mstejas610" target="_blank" rel="noopener">GitHub ↗</a>
+      <a class="connect__link" href="https://www.linkedin.com/in/mareddy-sai-tejas/" target="_blank" rel="noopener">LinkedIn ↗</a>
+      <a class="connect__link" href="mailto:mareddysai.tejas@gmail.com">Email ↗</a>
+    </div>
+  </section>
 
-<!-- ========== WARM "WHY" CARDS (typewriter) ========== -->
-<div class="section-head reveal">
-  <div class="section-head__num">— VI —</div>
-  <h2 class="section-head__title">Three things I <em>keep.</em></h2>
-  <p class="section-head__sub">Warm-toned, human-facing. Hover (or tap) a card to hear the why.</p>
-</div>
-<section class="why">
-  <div class="why__grid">
-    <article class="why__card" data-quote="Code, Secure, Repeat. The order matters. I build, I check it against the threat, and I ship it again cleaner than before. That loop is the whole job.">
-      <div class="why__body">
-        <h3 class="why__name">Ship it public</h3>
-        <div class="why__quote-wrap"><p class="why__prompt">hover to read the why</p><blockquote class="why__quote"></blockquote></div>
+  <!-- EXPERIENCE -->
+  <section class="section" id="experience">
+    <h2 class="section__eyebrow">Experience</h2>
+    <div class="xp">
+      <article class="xp-card">
+        <img class="xp-card__logo" src="assets/img/p2.jpg" alt="" width="36" height="36" loading="lazy">
+        <div class="xp-card__body">
+          <h3><a href="https://github.com/mstejas610/CyTutor" target="_blank" rel="noopener">CyTutor — Major Project, TIFAC-CORE</a></h3>
+          <p class="xp-card__meta">2025 — 2026 · Lead builder · Team of 4 · Amrita Coimbatore</p>
+          <p class="xp-card__desc">Hands-on cyber-security learning platform — challenge boards, domains &amp; leaderboards. My B.Tech major project under TIFAC-CORE in Cyber Security.</p>
+        </div>
+      </article>
+      <article class="xp-card">
+        <img class="xp-card__logo" src="assets/img/p1.jpg" alt="" width="36" height="36" loading="lazy">
+        <div class="xp-card__body">
+          <h3>Independent builder — Android &amp; Data</h3>
+          <p class="xp-card__meta">2024 — Present · Self-directed · Remote</p>
+          <p class="xp-card__desc">Shipping WofY (Kotlin), IPL 2026 Pulse (Python) and QueueCTL (Java 17). Preference for offline-first, file-persistent systems with no heavy infra to babysit.</p>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <!-- ACTIVITY / placeholder like prathm -->
+  <section class="section section--tight">
+    <h2 class="section__eyebrow">Activity</h2>
+    <p class="muted">Contribution graph ships via GitHub — every project here is a <a href="https://github.com/mstejas610" target="_blank" rel="noopener">public repo</a> you can audit today.</p>
+    <div class="activity-grid" aria-hidden="true">
+      <div class="activity-grid__row"><span></span><span></span><span></span><span></span><span class="on"></span><span></span><span></span></div>
+      <div class="activity-grid__row"><span class="on"></span><span></span><span></span><span class="on"></span><span></span><span></span><span></span></div>
+      <div class="activity-grid__row"><span></span><span class="on"></span><span></span><span></span><span></span><span class="on"></span><span></span></div>
+    </div>
+  </section>
+
+  <!-- PROJECTS -->
+  <section class="section" id="projects">
+    <div class="section__head">
+      <h2 class="section__eyebrow">Projects</h2>
+      <a class="section__more" href="https://github.com/mstejas610" target="_blank" rel="noopener">See all →</a>
+    </div>
+
+    <div class="projects">
+
+      <article class="proj">
+        <a class="proj__thumb" href="https://github.com/mstejas610/WofY" target="_blank" rel="noopener" aria-label="WofY">
+          <img src="assets/img/d3.jpg" alt="WofY preview" loading="lazy">
+        </a>
+        <div class="proj__body">
+          <h3 class="proj__title"><a href="https://github.com/mstejas610/WofY" target="_blank" rel="noopener">WofY</a></h3>
+          <div class="proj__links"><a href="https://github.com/mstejas610/WofY" target="_blank" rel="noopener">Code ↗</a><span class="proj__live">Android · Kotlin</span></div>
+          <p class="proj__desc">A lock-screen that reminds you time matters. Life-calendar grid, rendered once per update — no trackers, no always-on services, no subscriptions.</p>
+          <div class="proj__tags"><span>TypeScript</span><span>Kotlin</span><span>Android</span><span>Offline-first</span></div>
+        </div>
+      </article>
+
+      <article class="proj">
+        <a class="proj__thumb" href="https://github.com/mstejas610/IPL26" target="_blank" rel="noopener" aria-label="IPL 2026 Pulse">
+          <img src="assets/img/d1.jpg" alt="IPL 2026 Pulse preview" loading="lazy">
+        </a>
+        <div class="proj__body">
+          <h3 class="proj__title"><a href="https://github.com/mstejas610/IPL26" target="_blank" rel="noopener">IPL 2026 Pulse</a></h3>
+          <div class="proj__links"><a href="https://github.com/mstejas610/IPL26" target="_blank" rel="noopener">Code ↗</a><span class="proj__live">Data Pipeline · Python</span></div>
+          <p class="proj__desc">Ball-by-ball cricket data recovered from a flaky web — 4 layered fallbacks, one normalized schema, integrity checks, exported as CSV + JSON with a static dashboard.</p>
+          <div class="proj__tags"><span>Python</span><span>Playwright</span><span>pandas</span><span>Data pipeline</span></div>
+        </div>
+      </article>
+
+      <article class="proj">
+        <a class="proj__thumb" href="https://github.com/mstejas610/CyTutor" target="_blank" rel="noopener" aria-label="CyTutor">
+          <img src="assets/img/p2.jpg" alt="CyTutor preview" loading="lazy">
+        </a>
+        <div class="proj__body">
+          <h3 class="proj__title"><a href="https://github.com/mstejas610/CyTutor" target="_blank" rel="noopener">CyTutor</a></h3>
+          <div class="proj__links"><a href="https://github.com/mstejas610/CyTutor" target="_blank" rel="noopener">Code ↗</a><span class="proj__live">Major Project</span></div>
+          <p class="proj__desc">Web platform for hands-on cyber-security challenges, gamified learning paths and leaderboards — built with a 4-person team.</p>
+          <div class="proj__tags"><span>Platform</span><span>Security</span><span>Team · 4</span><span>TIFAC-CORE</span></div>
+        </div>
+      </article>
+
+      <article class="proj">
+        <a class="proj__thumb" href="https://github.com/mstejas610/queue-ctl" target="_blank" rel="noopener" aria-label="QueueCTL">
+          <img src="assets/img/d2.jpg" alt="QueueCTL preview" loading="lazy">
+        </a>
+        <div class="proj__body">
+          <h3 class="proj__title"><a href="https://github.com/mstejas610/queue-ctl" target="_blank" rel="noopener">QueueCTL</a></h3>
+          <div class="proj__links"><a href="https://github.com/mstejas610/queue-ctl" target="_blank" rel="noopener">Code ↗</a><span class="proj__live">Java 17 · Maven</span></div>
+          <p class="proj__desc">Persistent job queue with exponential-backoff retries, DLQ and file-locked exactly-once execution. No DB, no Redis — just disk + Java + JUnit 5.</p>
+          <div class="proj__tags"><span>Java 17</span><span>Job queue</span><span>Exactly-once</span><span>JUnit 5</span></div>
+        </div>
+      </article>
+
+      <article class="proj">
+        <a class="proj__thumb" href="https://github.com/mstejas610/data-pipeline-dashboard" target="_blank" rel="noopener" aria-label="Data Analytics Platform">
+          <img src="assets/img/p3.jpg" alt="Data Analytics Platform preview" loading="lazy">
+        </a>
+        <div class="proj__body">
+          <h3 class="proj__title"><a href="https://github.com/mstejas610/data-pipeline-dashboard" target="_blank" rel="noopener">Data Analytics Platform</a></h3>
+          <div class="proj__links"><a href="https://github.com/mstejas610/data-pipeline-dashboard" target="_blank" rel="noopener">Code ↗</a><span class="proj__live">FastAPI · Python</span></div>
+          <p class="proj__desc">Raw CSV in, queryable dashboard out — cleaning, reports, FastAPI backend and chart UI in one reproducible pipeline.</p>
+          <div class="proj__tags"><span>Python</span><span>FastAPI</span><span>Dashboard</span><span>ETL</span></div>
+        </div>
+      </article>
+
+      <article class="proj">
+        <a class="proj__thumb" href="https://mstejas610.github.io/hackathon-tracker-2025/" target="_blank" rel="noopener" aria-label="Hackathon Tracker">
+          <img src="assets/img/p1.jpg" alt="Hackathon Tracker preview" loading="lazy">
+        </a>
+        <div class="proj__body">
+          <h3 class="proj__title"><a href="https://mstejas610.github.io/hackathon-tracker-2025/" target="_blank" rel="noopener">Hackathon Tracker 2025</a></h3>
+          <div class="proj__links"><a href="https://mstejas610.github.io/hackathon-tracker-2025/" target="_blank" rel="noopener">Live ↗</a><span class="proj__live">GitHub Pages</span></div>
+          <p class="proj__desc">Aggregates active hackathons from DevPost + MLH, rebuilt every six hours by GitHub Actions — open it and it’s current.</p>
+          <div class="proj__tags"><span>Automation</span><span>Scraping</span><span>GitHub Actions</span><span>Static</span></div>
+        </div>
+      </article>
+
+    </div>
+  </section>
+
+  <!-- SKILLS -->
+  <section class="section" id="skills">
+    <h2 class="section__eyebrow">Skills</h2>
+    <div class="pill-grid">
+      <span>TypeScript</span><span>JavaScript</span><span>Kotlin</span><span>Java 17</span><span>Python</span><span>C++</span>
+      <span>SQL</span><span>HTML</span><span>CSS</span><span>React</span><span>Next.js</span><span>Tailwind CSS</span>
+      <span>Node.js</span><span>Express</span><span>FastAPI</span><span>PostgreSQL</span><span>MongoDB</span><span>Prisma</span>
+      <span>Supabase</span><span>Git</span><span>GitHub</span><span>Docker</span><span>Playwright</span><span>JUnit 5</span>
+      <span>Figma</span><span>Bash</span>
+    </div>
+    <div class="skill-bars">
+      <div><span>Frontend Architecture</span><span>Design Systems</span><span>Product Thinking</span><span>Data Pipelines</span><span>Android</span></div>
+    </div>
+  </section>
+
+  <!-- ACHIEVEMENTS -->
+  <section class="section" id="achievements">
+    <h2 class="section__eyebrow">Achievements</h2>
+    <div class="ach">
+      <div class="ach__item"><div class="ach__dot"></div><div><h3>Major Project — TIFAC-CORE</h3><p>2025—26 · Acknowledged build with a 4-person team for hands-on security education.</p></div></div>
+      <div class="ach__item"><div class="ach__dot"></div><div><h3>Reproducible pipelines > screenshots</h3><p>Every project ships with a repo, a README that runs, and a demo you can open.</p></div></div>
+      <div class="ach__item"><div class="ach__dot"></div><div><h3>Offline-first bias</h3><p>WofY and QueueCTL prove small, file-persistent systems can replace heavy infra.</p></div></div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section class="section section--card" id="contact">
+    <div class="contact-card">
+      <div class="contact-card__left">
+        <img src="assets/img/hero.jpg" alt="" width="72" height="72" loading="lazy">
+        <div>
+          <p class="contact-card__still">Still reading? That means something clicked.</p>
+          <p class="contact-card__sub">Let’s talk — internships, collaborations, security / full-stack work.</p>
+        </div>
       </div>
-    </article>
-    <article class="why__card" data-quote="A claim without a link is just a claim. Every project here ends in a repository you can open, because the work should be auditable, not aspirational.">
-      <div class="why__body">
-        <h3 class="why__name">Evidence over polish</h3>
-        <div class="why__quote-wrap"><p class="why__prompt">hover to read the why</p><blockquote class="why__quote"></blockquote></div>
+      <div class="contact-card__actions">
+        <a class="btn btn--primary" href="mailto:mareddysai.tejas@gmail.com">Send an email</a>
+        <a class="btn btn--ghost" href="https://www.linkedin.com/in/mareddy-sai-tejas/" target="_blank" rel="noopener">LinkedIn ↗</a>
       </div>
-    </article>
-    <article class="why__card" data-quote="The hard part of WofY was what I left out — no trackers, no always-on services, no subscription. Restraint is a feature you can feel on page one.">
-      <div class="why__body">
-        <h3 class="why__name">Restraint as craft</h3>
-        <div class="why__quote-wrap"><p class="why__prompt">hover to read the why</p><blockquote class="why__quote"></blockquote></div>
+    </div>
+
+    <form class="contact-form" id="contactForm">
+      <div class="contact-form__row">
+        <label><span>Your name</span><input name="name" type="text" placeholder="First and last" required></label>
+        <label><span>Email</span><input name="email" type="email" placeholder="you@domain.com" required></label>
       </div>
-    </article>
-  </div>
-</section>
-
-<!-- ========== DIVIDER VII ========== -->
-<div class="divider"><span class="divider__roman">VII</span><span>— Trajectory —</span></div>
-
-<!-- ========== TRAJECTORY EXPANDABLE ========== -->
-<div class="section-head reveal">
-  <div class="section-head__num">— VII —</div>
-  <h2 class="section-head__title">Trajectory, <em>expandable.</em></h2>
-  <p class="section-head__sub">Tap a row for the detail. Everything verifiable through the linked repositories.</p>
-</div>
-<section class="trajectory">
-  <div class="traj__list">
-    <div class="traj-row">
-      <div class="traj-row__main"><div class="traj-when">2022 — 2026</div><div class="traj-what">B.Tech, CSE <em>(Cyber Security)</em></div><div class="traj-detail-short">Amrita School of Computing</div><div class="traj-expand">+</div></div>
-      <dl class="traj-row__detail"><div class="traj-detail__inner"><dt>Where</dt><dd>Amrita Vishwa Vidyapeetham, Coimbatore · <em>Batch 22UCYS</em></dd><dt>Focus</dt><dd>Systems, networks, applied security — the TIFAC-CORE track.</dd><dt>Evidence</dt><dd>Coursework repos and the CyTutor major project below.</dd></div></dl>
-    </div>
-    <div class="traj-row">
-      <div class="traj-row__main"><div class="traj-when">2025 — 26</div><div class="traj-what">CyTutor <em>· Major project</em></div><div class="traj-detail-short">Cyber-security platform, team of 4</div><div class="traj-expand">+</div></div>
-      <dl class="traj-row__detail"><div class="traj-detail__inner"><dt>What</dt><dd>Hands-on security challenges and gamified learning paths.</dd><dt>Team</dt><dd>Four-person build, acknowledged by <em>TIFAC-CORE</em>, ASC Coimbatore.</dd><dt>Link</dt><dd><a href="https://github.com/mstejas610/CyTutor" target="_blank" rel="noopener noreferrer">github.com/mstejas610/CyTutor ↗</a></dd></div></dl>
-    </div>
-    <div class="traj-row">
-      <div class="traj-row__main"><div class="traj-when">2026</div><div class="traj-what">WofY <em>&amp; AI tooling</em></div><div class="traj-detail-short">Shipping an Android product + agents</div><div class="traj-expand">+</div></div>
-      <dl class="traj-row__detail"><div class="traj-detail__inner"><dt>Now</dt><dd>Building WofY (Kotlin) and exploring open-source agent/SRE tooling.</dd><dt>Why</dt><dd>Small, honest, reproducible things.</dd><dt>Link</dt><dd><a href="https://github.com/mstejas610/WofY" target="_blank" rel="noopener noreferrer">github.com/mstejas610/WofY ↗</a></dd></div></dl>
-    </div>
-  </div>
-</section>
-
-<!-- ========== DIVIDER VIII ========== -->
-<div class="divider"><span class="divider__roman">VIII</span><span>— Live demos —</span></div>
-
-<!-- ========== DEMOS / TALKS GRID ========== -->
-<div class="section-head reveal">
-  <div class="section-head__num">— VIII —</div>
-  <h2 class="section-head__title">Things you can <em>open.</em></h2>
-  <p class="section-head__sub">Three live surfaces, not screenshots. Click play for a (decorative) now-playing state.</p>
-</div>
-<section class="lectures">
-  <div class="lectures__grid">
-    <div class="talk reveal"><div class="talk__video" data-video="ht"><img class="talk__poster" src="assets/img/p1.jpg" alt=""><span class="talk__corner">LIVE · 2025</span><button class="talk__play" aria-label="Play"></button><span class="talk__duration">DEMO</span></div><div class="talk__meta"><span>HACKATHON TRACKER</span><span>GitHub PAGES</span></div><h3 class="talk__title">A tracker that <em>refreshes itself.</em></h3><p class="talk__blurb">Aggregates active hackathons from DevPost + MLH, rebuilt every six hours by GitHub Actions. Open it and watch it be current.</p><a class="spread__link" href="https://mstejas610.github.io/hackathon-tracker-2025/" target="_blank" rel="noopener noreferrer">Open live ↗</a></div>
-    <div class="talk reveal reveal--delay-1"><div class="talk__video" data-video="cyt"><img class="talk__poster" src="assets/img/p2.jpg" alt=""><span class="talk__corner">PROJECT · 2025</span><button class="talk__play" aria-label="Play"></button><span class="talk__duration">REPO</span></div><div class="talk__meta"><span>CYTUTOR</span><span>MAJOR PROJECT</span></div><h3 class="talk__title">A platform for <em>learning security.</em></h3><p class="talk__blurb">Challenge boards, domains, and a leaderboard — the B.Tech major project, acknowledged by TIFAC-CORE.</p><a class="spread__link" href="https://github.com/mstejas610/CyTutor" target="_blank" rel="noopener noreferrer">Repository ↗</a></div>
-    <div class="talk reveal reveal--delay-2"><div class="talk__video" data-video="ipl"><img class="talk__poster" src="assets/img/p3.jpg" alt=""><span class="talk__corner">PIPELINE · 2026</span><button class="talk__play" aria-label="Play"></button><span class="talk__duration">REPO</span></div><div class="talk__meta"><span>IPL 2026 PULSE</span><span>PYTHON</span></div><h3 class="talk__title">Ball-by-ball, <em>recovered.</em></h3><p class="talk__blurb">A layered multi-source scraper with integrity checks and a static analytics dashboard.</p><a class="spread__link" href="https://github.com/mstejas610/IPL26" target="_blank" rel="noopener noreferrer">Repository ↗</a></div>
-  </div>
-</section>
-
-<!-- ========== DIVIDER IX ========== -->
-<div class="divider"><span class="divider__roman">IX</span><span>— First touch —</span></div>
-
-<!-- ========== CONTACT / SIGNUP ========== -->
-<section class="contact-signup" id="contact" data-section="Contact">
-  <div class="signup__inner">
-    <div class="signup__text">
-      <span class="eyebrow">05 · FIRST TOUCH</span>
-      <h2 class="section-head__title">Let's build <em>something.</em></h2>
-      <p class="section-head__sub">Open to internships, collaborations, and security or full-stack work. The fastest way to reach me is email or LinkedIn.</p>
-      <ul class="signup__list">
-        <li>Public repos — every claim links to source.</li>
-        <li>Android, data, and security tooling.</li>
-        <li>I read email and LinkedIn daily.</li>
-        <li>No agencies, please — direct only.</li>
-      </ul>
-    </div>
-    <form class="signup__form" id="contactForm">
-      <label><span>Your name</span><input type="text" name="name" placeholder="First and last" required></label>
-      <label><span>Email</span><input type="email" name="email" placeholder="you@domain.com" required></label>
-      <label><span>What's the build?</span><textarea name="message" rows="3" placeholder="A role, a project, or just an idea…" required></textarea></label>
-      <button type="submit" class="signup__btn"><span>Send message</span><span class="arrow">→</span></button>
-      <p class="signup__note">Opens your mail app, pre-filled. No server, no tracking.</p>
+      <label><span>What’s the build?</span><textarea name="message" rows="4" placeholder="A role, a project, or just an idea…" required></textarea></label>
+      <button class="btn btn--primary btn--full" type="submit"><span>Send message</span><span> →</span></button>
+      <p class="form-note">Opens your mail app, pre-filled. No server, no tracking.</p>
     </form>
-  </div>
-</section>
+  </section>
 
-<!-- ========== COLOPHON ========== -->
-<footer class="colophon-foot">
-  <div class="footer__inner">
-    <div class="footer__brand"><div class="footer-name">Sai Tejas</div><p>Cyber-security undergrad and builder. Android, data, and security tooling — shipped with public, verifiable source.</p></div>
-    <div class="footer__col"><h4>Work</h4><ul><li><a href="#work">Selected work</a></li><li><a href="https://github.com/mstejas610" target="_blank" rel="noopener noreferrer">All repositories</a></li><li><a href="#palette">Stack</a></li></ul></div>
-    <div class="footer__col"><h4>Connect</h4><ul><li><a href="mailto:mareddysai.tejas@gmail.com">Email</a></li><li><a href="https://www.linkedin.com/in/mareddy-sai-tejas/" target="_blank" rel="noopener noreferrer">LinkedIn</a></li><li><a href="https://github.com/mstejas610" target="_blank" rel="noopener noreferrer">GitHub</a></li></ul></div>
-    <div class="footer__col"><h4>Where</h4><ul><li>India</li><li class="em">Amrita, Coimbatore</li><li class="em">Open to remote</li></ul></div>
-  </div>
-  <div class="colophon">
-    <p>Set in <em>Fraunces</em> by Thirteen, <em>Inter</em> by Rasmus Andersson, and <em>JetBrains Mono</em>. Built as a single self-contained page — hand-written HTML, CSS, and vanilla JS, with GSAP, ScrollTrigger, and Lenis for motion. Every project ends in a real repository.</p>
-    <p>No part of this monograph is invented. Every line of work is linked, weighed, and — where necessary — argued for, by hand.</p>
-    <div class="colophon__sig">— END · MONOGRAPH I · MAREDDY SAI TEJAS · MMXXVI —</div>
+</main>
+
+<footer class="site-footer">
+  <div class="site-footer__inner">
+    <p>Designed and developed by <a href="https://github.com/mstejas610" target="_blank" rel="noopener">Mareddy Sai Tejas</a> — clone study of <a href="https://prathm.me" target="_blank" rel="noopener">prathm.me</a> for portfolio migration practice.</p>
+    <p class="muted mono">© 2026 · Built in the open · <a href="https://github.com/mstejas610/mstejas610.github.io/tree/clone/prathm">Branch: clone/prathm</a></p>
   </div>
 </footer>
-
-<!-- ========== BREATH GUIDE ========== -->
-<div class="breath-guide" id="breathGuide" aria-hidden="true">
-  <div class="breath-orb"></div>
-  <div class="breath-info"><span class="breath-label" id="breathLabel">Inhale</span><span class="breath-phase" id="breathPhase">slow · 1 of 4</span></div>
-</div>
-
-<!-- ========== SOUND TOAST ========== -->
-<div class="sound-toast" id="soundToast">
-  <span class="sound-toast__text">A single soft chime on first scroll — opt in?</span>
-  <div class="sound-toast__btns">
-    <button class="sound-toast__btn secondary" id="soundDecline">Not now</button>
-    <button class="sound-toast__btn" id="soundAccept">Enable</button>
-  </div>
-</div>
-
-<button class="sound-toggle" id="soundToggle" aria-label="Toggle ambient sound">
-  <span class="sound-toggle__icon"><svg width="14" height="14" viewBox="0 0 14 14"><path d="M2 5 L2 9 L5 9 L8 12 L8 2 L5 5 Z" fill="currentColor"/><path class="sound-wave wave-1" d="M9.8 4 Q11.5 7 9.8 10" stroke="currentColor" fill="none" stroke-width="0.8" stroke-linecap="round"/><path class="sound-wave wave-2" d="M11.5 2.4 Q14 7 11.5 11.6" stroke="currentColor" fill="none" stroke-width="0.8" stroke-linecap="round"/></svg></span>
-  <span class="sound-toggle__label" id="soundLabel">Sound · Off</span>
-</button>
-
-<a class="skip-link" href="#hero">Skip to content</a>
 
 <script src="assets/main.js" defer></script>
 </body>
