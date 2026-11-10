@@ -10,10 +10,12 @@ Live site: **https://mstejas610.github.io/**
 
 ## Structure
 ```
-index.html        # single-page site (hero, about, work, skills, education, contact)
-assets/styles.css  # dark, responsive theme
-assets/main.js     # project filtering + active-nav state
+index.html        # single-page monograph with projects, education and contact
+assets/styles.css  # dark editorial design system and responsive layouts
+assets/main.js     # optional motion, scroll effects and mailto form handling
 ```
+
+The page works without a build step. The timeline uses native disclosure elements, project links are standard anchors, and the contact form opens a pre-filled email in the visitor's mail app.
 
 ## Updating the site
 1. Edit `index.html`, `assets/styles.css`, or `assets/main.js`.
